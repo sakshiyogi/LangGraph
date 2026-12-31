@@ -34,4 +34,4 @@ print(result)
 
 print(graph.get_graph().draw_ascii()) 
 
-print(graph.get_graph().draw_mermaid_png(output_file_path="graph.png"))
+# print(graph.get_graph().draw_mermaid_png(output_file_path="graph.png"))

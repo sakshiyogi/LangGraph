@@ -1,2 +1,5 @@
 langgraph
 grandalf
+langchain-google-genai
+langchain-core
+dotenv
